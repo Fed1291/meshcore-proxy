@@ -22,6 +22,9 @@ données dans une fenêtre, depuis n'importe quel ordinateur de votre réseau.
 - **Explorer.** Le mesh autour de vous, ou en relief 3D, avec les paquets rejoués le long de leurs chemins.
 - **Les chats.** Fenêtres de canaux et de messages directs, avec réponses, coches de remise et régions, et une recherche
   dans un chat ou dans tous.
+- **Réactions, contacts partagés, positions et GIF.** L'app décode ce qu'envoient d'autres apps MeshCore, comme
+  MeshCore Open et MeshCore One : les réactions s'affichent sous leur message, les contacts partagés en fiche, les
+  positions et les GIF en liens. Elle les affiche, elle n'en envoie pas.
 - **Live et Journal.** Le flux d'événements décodés du proxy, et le log de son service.
 - **Français et anglais.** Elle suit la langue du système ; Connexion et réglages > Langue la change aussitôt.
   « Ajouter une langue », au même endroit, crée un fichier à traduire dans une autre.

@@ -20,6 +20,9 @@ données et les chats sur votre téléphone.
 - **Les chats.** Canaux (public, hashtag, privés) et messages directs, en direct, avec réponses, liens et état de
   remise, et « Renvoyer » d'un seul appui.
 - **La recherche.** Vos messages, dans un chat ou dans tous : des mots, une `"phrase exacte"`, ou `-mot` pour en écarter un.
+- **Réactions, contacts partagés, positions et GIF.** L'app décode ce qu'envoient d'autres apps MeshCore, comme
+  MeshCore Open et MeshCore One : les réactions s'affichent sous leur message, les contacts partagés en fiche, les
+  positions et les GIF en liens. Elle les affiche, elle n'en envoie pas.
 - **Pas de double envoi.** Chaque message a son propre id. Après une erreur réseau, l'app répète la demande avec le
   même id, et le proxy n'envoie chaque id qu'une fois.
 - **Les contacts.** Chaque noeud que le proxy connaît : recherche, filtres, une fiche par contact avec sa route et sa clé.
