@@ -20,9 +20,6 @@ same data and the chats to your phone.
 - **Chats.** Channels (public, hashtag, private) and direct messages, live, with replies, links and
   delivery status, and "Send again" in one tap.
 - **Search.** Your messages, in one chat or all of them: words, an `"exact phrase"`, or `-word` to leave one out.
-- **Reactions, shared contacts, positions and GIFs.** The app decodes what other MeshCore apps, such as MeshCore
-  Open and MeshCore One, send: reactions show under their message, shared contacts as a card, positions and GIFs as
-  links. It displays them, it doesn't send them.
 - **No duplicate sends.** Each message has its own id. After a network error the app repeats the
   request with the same id, and the proxy sends each id once.
 - **Contacts.** Every node the proxy knows: search, filters, a card per contact with its route and key.

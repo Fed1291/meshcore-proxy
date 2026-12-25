@@ -56,6 +56,9 @@ Je fais surtout des outils pour moi et je les partage tels quels. Par FED1291.
   jusqu'à 24 heures.
 - **Rechercher dans vos messages.** Dans la console, l'app desk et l'app Android : des mots, une
   `"phrase exacte"`, ou `-mot` pour en écarter un, dans tout l'historique stocké.
+- **Réactions, contacts partagés, positions et GIF.** Les apps desk et Android décodent ce qu'envoient d'autres apps
+  MeshCore, comme MeshCore Open et MeshCore One : [voir à quoi ça ressemble](#apps-facultatives). Elles les affichent,
+  elles n'en envoient pas. La console les montre aussi, en texte.
 - **Liste de contacts instantanée.** Le proxy garde les contacts de la radio : une app les reçoit tous d'un
   coup au lieu de les attendre par Bluetooth.
 - **Ce que vous envoyez apparaît sur vos autres appareils.** Un message de canal envoyé du téléphone s'affiche
@@ -289,6 +292,13 @@ Les apps MeshCore marchent telles quelles. Deux apps facultatives sont faites po
   avec la radio qui reste connectée au proxy pendant que le téléphone va et vient.
 
 [![L'app desk sur sa page Aperçu](images/desk-window.svg)](desk/README.fr.md)
+
+Des réactions, un GIF, un contact partagé et une position venus d'autres apps MeshCore, dans l'app desk et sur le
+téléphone :
+
+[![Dans l'app desk : des réactions sous un message, un GIF en lien, un contact partagé en fiche et une position en lien](images/desk-codes.svg)](desk/README.fr.md)
+
+[![La même chose dans l'app Android](images/android-codes.svg)](android/README.fr.md)
 
 ## Pour aller plus loin
 

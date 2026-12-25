@@ -22,9 +22,6 @@ data in a window, from any computer on your network.
 - **Explore.** The mesh around you, or on the 3D terrain, with packets replayed along their paths.
 - **Chats.** Channel and direct-message windows, with replies, delivery ticks and regions, and a search over
   one chat or all of them.
-- **Reactions, shared contacts, positions and GIFs.** The app decodes what other MeshCore apps, such as MeshCore
-  Open and MeshCore One, send: reactions show under their message, shared contacts as a card, positions and GIFs as
-  links. It displays them, it doesn't send them.
 - **Live and logs.** The proxy's decoded event stream, and its service log.
 - **English and French.** It follows the system's language; Connection & settings > Language changes it at
   once. "Add a language" there makes a file to translate into another one.
